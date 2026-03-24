@@ -1,4 +1,4 @@
-const API = "https://misas-backend-nfoz.onrender.com";
+const API = "https://misas-backend-production.up.railway.app";
 
 async function cargarUsuarios() {
     const res = await fetch(`${API}/usuarios`, {

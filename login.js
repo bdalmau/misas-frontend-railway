@@ -5,7 +5,7 @@ async function login() {
 
     errorDiv.textContent = "";
 
-    const res = await fetch("https://misas-backend-nfoz.onrender.com/login", {
+    const res = await fetch("https://misas-backend-production.up.railway.app/login", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ usuario, password })
